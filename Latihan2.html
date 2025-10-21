@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Registrasi</title>
+    <script src="script.js" defer></script>
+    <style>
+        /* (Opsional) Sedikit style agar terlihat rapi */
+        body { font-family: sans-serif; margin: 20px; }
+        div { margin-bottom: 10px; }
+        label { display: inline-block; width: 120px; }
+        button { margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <h2>Form Registrasi</h2>
+
+    <form id="formRegistrasi">
+        <div>
+            <label for="namaDepan">Nama Depan:</label>
+            <input type="text" id="namaDepan" name="namaDepan">
+        </div>
+        <div>
+            <label for="namaBelakang">Nama Belakang:</label>
+            <input type="text" id="namaBelakang" name="namaBelakang">
+        </div>
+        <div>
+            <button type="button" id="tombolKirim">Registrasi</button>
+        </div>
+    </form>
+
+</body>
+</html>
